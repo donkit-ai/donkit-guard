@@ -1,6 +1,10 @@
 # Donkit Guard
 
-Open-source guard for LLM traffic and AI-agent actions. It answers three questions on every request and every tool call:
+Donkit Guard checks LLM traffic and AI-agent actions.
+
+**[Noncommercial use only](LICENSE).** For business use, resale or a customer pilot, [contact Donkit](https://donkit.ai) for a separate written agreement.
+
+Guard answers three questions on every request and every tool call:
 
 1. **What is this data allowed to reach?** Secrets, personal data and corporate rules are checked against the *full* payload before it leaves for a model provider: messages, retrieved context, tool results and structured arguments.
 2. **What is this agent allowed to do?** Every tool call is checked before execution against the trusted context your runtime supplies: who is acting, on whose behalf, which tool, which resource, which operation, with which arguments. Identity comes from the authenticated session, never from fields the model produced.
@@ -65,4 +69,8 @@ Contributions are welcome; please read [CONTRIBUTING.md](CONTRIBUTING.md) (DCO s
 
 ## License
 
-Apache License 2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+This source tree is available under the [Donkit Guard Noncommercial License 1.0](LICENSE). You may use, modify and share it for noncommercial purposes under those terms.
+
+Releases through [v0.1.0a5](https://github.com/donkit-ai/donkit-guard/tree/v0.1.0a5) remain under [Apache 2.0](https://github.com/donkit-ai/donkit-guard/blob/v0.1.0a5/LICENSE). This includes the published 0.1.0a5 images pinned in the Compose example. The new license does not restrict rights to previously released material.
+
+Third-party components retain their own licenses. See [NOTICE](NOTICE) and [third-party notices](THIRD_PARTY_NOTICES.md).

@@ -1,8 +1,9 @@
 # Third-party notices
 
-Donkit Guard is licensed under the Apache License 2.0 (see `LICENSE`). The
-following third-party material is included in this repository or in the images
-built from it.
+The [Donkit Guard Noncommercial License](LICENSE) applies to Donkit Guard.
+The components below retain their own licenses. A copy of the
+[Apache License 2.0](third_party/Apache-2.0.txt) is included for the
+Apache-licensed material.
 
 ## Included in the `donkit-guard` package
 

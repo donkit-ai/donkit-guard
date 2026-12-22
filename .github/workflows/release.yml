@@ -105,7 +105,7 @@ jobs:
           labels: |
             org.opencontainers.image.source=https://github.com/donkit-ai/donkit-guard
             org.opencontainers.image.version=${{ needs.build.outputs.version }}
-            org.opencontainers.image.licenses=Apache-2.0
+            org.opencontainers.image.licenses=LicenseRef-Donkit-Guard-Noncommercial-1.0
 
   github-release:
     name: GitHub release

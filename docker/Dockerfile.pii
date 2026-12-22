@@ -21,6 +21,8 @@ RUN pip install -r /app/services/pii/requirements.txt
 RUN python -c "import tldextract; print(tldextract.extract('user@example.ru'))" \
     && chmod -R a+r /opt/tldextract-cache
 
+COPY LICENSE NOTICE THIRD_PARTY_NOTICES.md ./
+COPY third_party/Apache-2.0.txt ./third_party/
 COPY services/pii/*.py /app/services/pii/
 RUN touch /app/services/__init__.py /app/services/pii/__init__.py
 
