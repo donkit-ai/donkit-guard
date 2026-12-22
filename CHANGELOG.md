@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Donkit Guard is now source-available for noncommercial use under the [Donkit Guard Noncommercial License 1.0](LICENSE). Business use, resale and commercial customer pilots require a separate written agreement. Releases through 0.1.0a5 retain their Apache 2.0 terms. Third-party licenses are unchanged.
+
 ## [0.1.0a5] - 2026-11-09
 
 ### Added
