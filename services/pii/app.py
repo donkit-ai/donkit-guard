@@ -15,7 +15,7 @@ from typing import TYPE_CHECKING
 
 from fastapi import FastAPI, Response
 from pydantic import BaseModel, ConfigDict, Field
-from services.pii.engine import EN_MODEL, RU_MODEL, build_analyzer
+from services.pii.engine import MODEL_NAME, build_analyzer
 from services.pii.thresholds import CANONICAL, passes
 
 if TYPE_CHECKING:
@@ -118,7 +118,8 @@ async def healthz(response: Response) -> HealthResponse:
     if _State.analyzer is None:
         response.status_code = 503
         return HealthResponse(status="loading")
-    return HealthResponse(status="ok", models={"ru": RU_MODEL, "en": EN_MODEL})
+    model = getattr(_State.analyzer, "model_name", MODEL_NAME)
+    return HealthResponse(status="ok", models={"ru": model, "en": model})
 
 
 async def _submit(segment: AnalyzeSegment, deadline: float) -> list[AnalyzeSpan]:
